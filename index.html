@@ -395,11 +395,19 @@
                         <button class="btn btn-danger" style="visibility: hidden;" onclick="">Voltar (não visível)</button>
                         <button class="btn btn-success px-3 fw-semibold"
                                 onclick="avancaInicio()">
-                        Iniciar a verificação ❯
+                        Iniciar SEM UMAMI❯
                         </button>
+
+                        <button class="btn btn-success px-3 fw-semibold"
+                                onclick="umami.track('iniciar_passo_a_passo'); avancaInicio()">
+                        Iniciar com UMAMI sem Validação ❯
+                        </button>
+
                         <button class="btn btn-success px-3 fw-semibold"
                                 onclick="if (typeof umami !== 'undefined') { umami.track('iniciar_passo_a_passo'); } avancaInicio()">
-                            Iniciar a verificação ### Com validação anti block ### ❯
+                            Iniciar com UMAMI ### Com validação anti block ### ❯
+                        </button>
+
                         </button>
                         <!-- <button class="btn btn-success px-3 fw-semibold" onclick="avancaInicio()">Iniciar a verificação ❯</button> -->
                     </div>

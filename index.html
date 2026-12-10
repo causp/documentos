@@ -6,6 +6,7 @@
 
         <!-- umami -->
         <script defer src="https://cloud.umami.is/script.js" data-website-id="afa1fed0-27f6-4112-a761-4081462ed5ad"></script>
+        
 
 
         <meta charset="UTF-8">
@@ -394,21 +395,14 @@
                     <div class="d-flex justify-content-between px-2">
                         <button class="btn btn-danger" style="visibility: hidden;" onclick="">Voltar (não visível)</button>
                         <button class="btn btn-success px-3 fw-semibold"
-                                onclick="avancaInicio()">
-                        Iniciar SEM UMAMI❯
-                        </button>
-
-                        <button class="btn btn-success px-3 fw-semibold"
-                                onclick="umami.track('iniciar_passo_a_passo'); avancaInicio()">
-                        Iniciar com UMAMI sem Validação ❯
-                        </button>
-
-                        <button class="btn btn-success px-3 fw-semibold"
+                                
                                 onclick="if (typeof umami !== 'undefined') { umami.track('iniciar_passo_a_passo'); } avancaInicio()">
-                            Iniciar com UMAMI ### Com validação anti block ### ❯
+                        Iniciar a verificação ❯
                         </button>
 
-                        </button>
+
+
+
                         <!-- <button class="btn btn-success px-3 fw-semibold" onclick="avancaInicio()">Iniciar a verificação ❯</button> -->
                     </div>
                 </div>
@@ -596,7 +590,10 @@
                         
                         </div>
 
-                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" onclick="umami.track('tipo_vinculo_selecionado'); irParaProximaEtapa()">
+                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" 
+                            onclick="if (typeof umami !== 'undefined') { umami.track('tipo_vinculo_selecionado'); } irParaProximaEtapa()"></button>
+                            
+    
                             Próximo ❯
                         </button>
                     </div>
@@ -1135,7 +1132,11 @@
                         
                         </div>
                
-                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" onclick="umami.track('tipo_cotrato_social_selecionado'); avancaAtoConstitutivo()">Próximo ❯</button>
+                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" 
+                            
+                        
+                            onclick="if (typeof umami !== 'undefined') { umami.track('tipo_cotrato_social_selecionado'); } avancaAtoConstitutivo()"></button>
+                        Próximo ❯</button>
                     </div>
                 </div>
             
@@ -2551,7 +2552,11 @@
                         
                         </div>
 
-                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" onclick="umami.track('cnpj_verificado'); verificarCNPJ()">Próximo ❯</button>
+                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" 
+                        
+                        
+                        onclick="if (typeof umami !== 'undefined') { umami.track('cnpj_verificado'); } verificarCNPJ()"></button>
+                        Próximo ❯</button>
                     </div>
                 </div>
 
@@ -2644,7 +2649,11 @@
                         
                         </div>
 
-                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" onclick="umami.track('vinculo_socio_iniciada_verificacao'); avancaNomeSocioNoQuadroSocietario()">Próximo ❯</button>
+                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" 
+                        
+                        
+                        onclick="if (typeof umami !== 'undefined') { umami.track('vinculo_socio_iniciada_verificacao'); } avancaNomeSocioNoQuadroSocietario()">
+                        Próximo ❯</button>
                     </div>
                 </div>
 
@@ -2849,7 +2858,11 @@
                         
                         </div>
 
-                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" onclick="umami.track('vinculo_prestador_iniciada_verificacao'); avancaVerificacaoDados()">Próximo ❯</button>
+                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" 
+                        
+                        
+                        onclick="if (typeof umami !== 'undefined') { umami.track('vinculo_prestador_iniciada_verificacao'); } avancaVerificacaoDados()">
+                        Próximo ❯</button>
                     </div>
                 </div>
 
@@ -3456,7 +3469,11 @@
                         
                         </div>
 
-                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" onclick="umami.track('vinculo_clt_iniciada_verificacao'); verificarTipoCLT()">Próximo ❯</button>
+                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" 
+                        
+                        
+                        onclick="if (typeof umami !== 'undefined') { umami.track('vinculo_clt_iniciada_verificacao'); } verificarTipoCLT()">
+                        Próximo ❯</button>
                     </div>
                 </div>
 
@@ -4120,7 +4137,13 @@
                         
                         </div>
 
-                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" onclick="umami.track('vinculo_outro_iniciada_verificacao'); avancaComHistorico('etapa30', 'etapa41', '[VINCULO-CORRETO] ✅ Selecionado outro tipo de vínculo')">Próximo ❯</button>
+                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" 
+                        
+                        
+                        onclick="if (typeof umami !== 'undefined') { umami.track('vinculo_outro_iniciada_verificacao'); } avancaComHistorico('etapa30', 'etapa41', '[VINCULO-CORRETO] ✅ Selecionado outro tipo de vínculo')">
+
+
+                        Próximo ❯</button>
                     </div>
                 </div>
                 
@@ -4207,7 +4230,11 @@
                             </div>                        
                         </div>
 
-                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" onclick="umami.track('vinculo_servidor_iniciada_verificacao'); avancaVerificacaoPortariaNomeacao()">Próximo ❯</button>
+                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" 
+                        
+                        
+                        onclick="if (typeof umami !== 'undefined') { umami.track('vinculo_servidor_iniciada_verificacao'); } avancaVerificacaoPortariaNomeacao()">
+                        Próximo ❯</button>
                     </div>
                 </div>
 
@@ -4413,7 +4440,11 @@
                         
                         </div>
 
-                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" onclick="umami.track('rrt_socio_iniciada_verificacao'); avancaRrtSocioAdmOuSocioComumVerificacao1()">Próximo ❯</button>
+                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" 
+                        
+                        
+                        onclick="if (typeof umami !== 'undefined') { umami.track('rrt_socio_iniciada_verificacao'); } avancaRrtSocioAdmOuSocioComumVerificacao1()">
+                        Próximo ❯</button>
                     </div>
                 </div>
 
@@ -4949,7 +4980,11 @@
                         </div>
 
 
-                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" onclick="umami.track('rrt_prestador_iniciada_verificacao'); avancaRrtPrestadorVerificacao1()">Próximo ❯</button>
+                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" 
+                        
+                        
+                        onclick="if (typeof umami !== 'undefined') { umami.track('rrt_prestador_iniciada_verificacao'); } avancaRrtPrestadorVerificacao1()">
+                        Próximo ❯</button>
                     </div>
                 </div>
 
@@ -5473,7 +5508,11 @@
                         </div>
 
 
-                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" onclick="umami.track('rrt_clt_iniciada_verificacao'); avancaRrtCltVerificacao1()">Próximo ❯</button>
+                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" 
+                        
+                        
+                        onclick="if (typeof umami !== 'undefined') { umami.track('rrt_clt_iniciada_verificacao'); } avancaRrtCltVerificacao1()">
+                        Próximo ❯</button>
                     </div>
                 </div>
 
@@ -5958,7 +5997,11 @@
                         </div>
 
 
-                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" onclick="umami.track('rrt_outro_iniciada_verificacao'); avancaRrtOutroVerificacao1()">Próximo ❯</button>
+                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" 
+                        
+                        
+                        onclick="if (typeof umami !== 'undefined') { umami.track('rrt_outro_iniciada_verificacao'); } avancaRrtOutroVerificacao1()">
+                        Próximo ❯</button>
                     </div>
                 </div>
 
@@ -6488,7 +6531,11 @@
                         </div>
 
 
-                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" onclick="umami.track('rrt_servidor_iniciada_verificacao'); avancaRrtServidorVerificacao1()">Próximo ❯</button>
+                        <button class="btn btn-primary siccau-cor px-3 fw-semibold" 
+                        
+                        
+                        onclick="if (typeof umami !== 'undefined') { umami.track('rrt_servidor_iniciada_verificacao'); } avancaRrtServidorVerificacao1()">
+                        Próximo ❯</button>
                     </div>
                 </div>
 
@@ -6837,7 +6884,9 @@
                         </div> -->
                         
                         <button class="btn btn-primary siccau-cor px-3 fw-semibold"
-                                onclick="umami.track('situacao_da_analise_verificada'); verificarPendenciasParaAvancar('etapa47', 'etapa48', 'Considerações finais visualizadas')">
+                                
+                        
+                                onclick="if (typeof umami !== 'undefined') { umami.track('situacao_da_analise_verificada'); } verificarPendenciasParaAvancar('etapa47', 'etapa48', 'Considerações finais visualizadas')">
                         Próximo ❯
                         </button>
 
@@ -6867,10 +6916,12 @@
                                     <a href="https://siccau.caubr.gov.br//app/view/sight/externo.php?form=CadastrarEmpresa"
                                         target="_blank"
                                         class="btn btn-success btn-lg px-5 shadow-sm d-inline-flex align-items-center gap-2"
-                                        onclick="umami.track('finalizar_clicou_em_solicitar_registro_siccau')">
+      
+                                        
+                                        onclick="if (typeof umami !== 'undefined') { umami.track('finalizar_clicou_em_solicitar_registro_siccau'); }">
 
-                                            Solicitar Registro
-                                            <i class="bi-box-arrow-up-right"></i>
+                                        Solicitar Registro
+                                        <i class="bi-box-arrow-up-right"></i>
                                     </a>
 
 

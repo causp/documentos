@@ -397,6 +397,10 @@
                                 onclick="avancaInicio()">
                         Iniciar a verificação ❯
                         </button>
+                        <button class="btn btn-success px-3 fw-semibold"
+                                onclick="if (typeof umami !== 'undefined') { umami.track('iniciar_passo_a_passo'); } avancaInicio()">
+                            Iniciar a verificação ### Com validação anti block ### ❯
+                        </button>
                         <!-- <button class="btn btn-success px-3 fw-semibold" onclick="avancaInicio()">Iniciar a verificação ❯</button> -->
                     </div>
                 </div>
